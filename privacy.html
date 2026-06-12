@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JuggerNote 개인정보 처리방침</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header class="site">
+  <span class="brand">JuggerNote</span>
+  <nav>
+    <a href="privacy.html" aria-current="page">한국어</a>
+    <a href="privacy-en.html">English</a>
+  </nav>
+</header>
+
+<h1>개인정보 처리방침</h1>
+<p class="updated">최종 수정: 2026년 6월 12일</p>
+
+<p>JuggerNote(이하 "앱")는 사용자의 콘텐츠를 기기에 보관하는 것을 원칙으로 하며, 아래에 설명한 경우 외에는 어떤 데이터도 수집하거나 외부로 전송하지 않습니다.</p>
+
+<h2>1. 수집하는 정보</h2>
+<p><strong>계정 정보</strong> — Apple로 로그인 시 Apple이 발급하는 익명 사용자 식별자만 인증 서버(Supabase)에 저장됩니다. 이메일과 이름은 요청하지 않습니다.</p>
+<p><strong>콘텐츠 데이터</strong> — 녹음 파일, 전사문, 노트, 퀴즈, 가져온 문서·웹 텍스트, 마커 사진은 모두 <strong>사용자 기기에만 저장</strong>됩니다. 당사 서버는 사용자 콘텐츠를 보관하지 않습니다.</p>
+
+<h2>2. AI 처리를 위한 일시 전송</h2>
+<p>다음 기능을 사용할 때 콘텐츠가 외부 AI 서비스로 일시 전송됩니다. 당사 서버(Supabase Edge Functions)는 요청을 중계만 하며 내용을 저장하지 않습니다.</p>
+<p><strong>전사(음성 → 텍스트)</strong> — 기기 내(온디바이스) 처리를 우선 사용합니다. 온디바이스 처리가 불가능한 경우에만 오디오가 Groq(Whisper API)로 전송됩니다.</p>
+<p><strong>노트·퀴즈·오피니언 생성</strong> — 전사 텍스트가 Anthropic(Claude API) 또는 Groq로 전송됩니다.</p>
+<p>외부 AI 제공사의 데이터 처리 정책:
+<a href="https://www.anthropic.com/legal/privacy">Anthropic</a> ·
+<a href="https://groq.com/privacy-policy/">Groq</a></p>
+
+<h2>3. 제3자 서비스</h2>
+<table>
+  <tr><th>서비스</th><th>용도</th><th>전송되는 것</th></tr>
+  <tr><td>Supabase</td><td>로그인 인증, API 중계</td><td>Apple 익명 식별자, 중계 요청 내용(저장 안 함)</td></tr>
+  <tr><td>Anthropic / Groq</td><td>AI 생성·전사</td><td>전사 텍스트 / 오디오 (위 2항)</td></tr>
+  <tr><td>YouTube</td><td>자막 가져오기</td><td>사용자가 입력한 영상 ID</td></tr>
+</table>
+
+<h2>4. 데이터 보관 및 삭제</h2>
+<p><strong>콘텐츠</strong> — 앱에서 소스를 삭제하면 관련 오디오·전사·노트·퀴즈가 기기에서 함께 삭제됩니다. 앱을 삭제하면 모든 데이터가 사라집니다.</p>
+<p><strong>계정</strong> — 설정 → 계정 삭제로 서버의 계정 정보를 영구 삭제할 수 있습니다. 삭제 즉시 인증 정보가 제거되며 복구할 수 없습니다.</p>
+
+<h2>5. 분석·광고·추적</h2>
+<p>앱은 분석 도구, 광고 SDK, 추적 기술을 일절 사용하지 않습니다.</p>
+
+<h2>6. 아동의 개인정보</h2>
+<p>앱은 만 13세(또는 거주 지역 법령이 정한 연령) 미만 아동을 대상으로 하지 않습니다.</p>
+
+<h2>7. 문의</h2>
+<p>개인정보 관련 문의: <a href="mailto:wgyuh@oponiti.com">wgyuh@oponiti.com</a></p>
+
+<footer>본 방침이 변경되면 이 페이지를 통해 공지합니다.</footer>
+</main>
+</body>
+</html>
